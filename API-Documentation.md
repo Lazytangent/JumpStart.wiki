@@ -1,4 +1,4 @@
-The Juice Box's API is organized around ReST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
+Jumpstart's API is organized around ReST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
 
 API routes are not user-facing and should only be used by developers.
 
@@ -24,70 +24,38 @@ Returns the user object if the credentials sent met the requirements and the ser
 
 Returns the demo user object
 
-## User Profile Routes
+## Project Routes
 
-### `GET /api/users/:userId`
+### `GET /api/projects`
 
-Returns the safe user object for the specified user
+Returns all the projects
 
-## Drinks Routes
+### `POST /api/projects`
 
-### `GET /api/drinks`
+Returns the new project object
 
-Returns all the drinks
+### `GET /api/projects/:projectId`
 
-### `POST /api/drinks`
+Returns the project object matching the specified id with its related comments
 
-Returns the new drink object
+### `PUT /api/projects/:projectId`
 
-### `GET /api/drinks/:drinkId`
+Returns the updated project object matching the specified id
 
-Returns the drink object matching the specified id with its related reviews
+### `DELETE /api/projects/:projectId`
 
-### `PUT /api/drinks/:drinkId`
+Returns a message of `'success'` upon successful deletion of the drink object and its related comments
 
-Returns the updated drink object matching the specified id
+## Project Comment Routes
 
-### `DELETE /api/drinks/:drinkId`
+### `POST /api/projects/:projectId/comments`
 
-Returns a message of `'success'` upon successful deletion of the drink object and its related reviews
+Returns the new comment object if it passes validation
 
-## Drink Review Routes
+### `PUT /api/projects/:projectId/comments/:commentId`
 
-### `POST /api/drinks/:drinkId/reviews`
+Returns the updated comment object if it passes validation
 
-Returns the new review object if it passes validation
+### `DELETE /api/projects/:projectId/comments/:commentId`
 
-### `PUT /api/drinks/:drinkId/reviews/:reviewId`
-
-Returns the updated review object if it passes validation
-
-### `DELETE /api/drinks/:drinkId/reviews/:reviewId`
-
-Returns a message of `'success'` if the review was deleted successfully
-
-## Bonus: Venue and Venue Review Routes
-
-### `GET /api/venues`
-
-Returns all the venues in an array of venue objects
-
-### `GET /api/venues/:venueId`
-
-Returns the venue object matching the specified id along with related reviews, else a message of `'Venue not found'`
-
-### `PATCH /api/venues/:venueId`
-
-Returns the Check In object with the current timestamp
-
-### `POST /api/venues/:venueId/reviews`
-
-Returns the new review object
-
-### `POST /api/venues/:venueId/reviews/:reviewId`
-
-Returns the updated review object
-
-### `DELETE /api/venues/:venueId/reviews/:reviewId`
-
-Returns a message of `'success'` upon successful deletion of the review
+Returns a message of `'success'` if the comment was deleted successfully

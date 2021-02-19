@@ -1,6 +1,6 @@
 # Login
 
-##### As an authorized user I want to able to create notebooks and questions.
+##### As an authorized user I want to able to create projects and make donations to existing projects.
 
 ### Questions
 
@@ -39,7 +39,7 @@
 
 # Signup
 
-##### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access CodeNote
+##### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access JumpStarter
 
 ### Questions
 
@@ -97,80 +97,86 @@
 3. Given that I am a logged out user
     - Then I will not be able to see the logout button, rather I would see the login or signup button.
 
-# Create a Note
+# Create a Project
 
-##### As a logged-in user, I want to be able to create a note
+##### As a logged-in user, I want to be able to create a project
 
 ### Questions
 
 -   Where will a logged in user be able to create a new note?
-    -   Logged in user will see a button `new note` near profile information
--   When creating a new note, where can the user edit a new note?
-    -   User see new text editor on the right of the screen
--   Are there required fields for a question?
-    -   There are no required fields
--   What if the user want to delete a note?
-    -   User will see a delete button when selecting the note
+    -   Logged in user will see a button `start a project` near profile information
+-   When creating a new project, where can the user add information?
+    -   User will be redirected to `/new-project` page
+-   Are there required fields for a project?
+    -   User needs both a name for the project and a description
+-   When a user creates a project, will there be a default image?
+    -   User will have a default image that they are encouraged to change.
+-   What if the user wants to delete or cancel a project?
+    -   User will see a delete button in the project page
+-   What if the user wants to add images to their project?
+    -   User will be able to add local images that will display in the project description.
+-   When a user creates a new project, where will they be redirected?
+    -   User will be redirected to the new project page `/:projectId`.
 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-    - Then I will be able to see and click on `New Note` button
-2. When I clicked on `New Note`
-    - Then I will see a new note in my feed untitled
-3. When I edit a new note
-    - The new note will be autosaved in the notes feed, and the updated at information will be updated
-4. When I delete a note
-    - The note will be deleted
+    - Then I will be able to see and click on `Start a Project` button
+2. When I clicked on `Start a Project`
+    - I will be redirected to `/new-project` page with a form field of name and description, and project thumbnail. The name and description field will be required.
+3. When I create a new project
+    - Project associated with userId is created and user will be redirected to the `/:projectId` page.
+4. When I delete a project
+    - Project will be deleted and user will be redirected to the `/` page
+5. When I add images to the project
+    - User will be prompted to add images from their local files, then they will be saved through AWS and displayed in the project feed
 
-# Bookmark a note
+# Make a donation to the project
 
-##### As a logged-in user, I want to be able to save my favorite notes
+##### As a logged-in user, I want to be able to make donations
 
 ### Questions
 
--   Where will a logged in user be able to see their favorite notes?
-    -   Logged in user will see a button `Bookmarks` near profile information
--   When selecting a favorite note, will the user be able to edit the information?
-    -   User can only edit the notes they create.
--   What if the user want to delete a favorite note?
-    -   Users can undo the bookmark.
+-   Where will a logged in user be able to make a donation?
+    -   Any user can navigate to specific project, and logged in users can donate or make a donation to the project
+-   When making a donation, what will the user see?
+    -   Users can add an amount they want to give along with an optional comment.
+-   When a user makes a plegde, where will they be redirected?
+    -   Users will be redirected the `/projectId` and they will see their comments on the comment feed in the project portion.
 
 ### Acceptance Criteria
 
 1. Given that I'm a logged in user
-    - Then I will be able to see and click on `Bookmark` button
-2. When I clicked on `Bookmark`
-    - Then I will my feed of bookmarked notes
-3. When I bookmark a new note
-    - The note will be saved in my bookmark feed
-4. When I delete a note in bookmarks
-    - The note will be no longer be in the feed
+    - Then I will be able click on `Donate` button
+2. Given that I'm a logged out user
+    - When I click on the `Donate` button, the login or signup modal will appear
+2. When I clicked on `Donate`
+    - Then a modal will appear with an amount to give, an optional comment, and whether or not the user wants to be anonymous
+3. When submit a Donation
+    - I will be redirected to the `/projectId` page, with the total amount updated and the number of pledges updated
+4. When I submit an anonymous donation
+    - If I make a comment, the user will have an anonymous title.
 
-# Make a note private or public
+# Find projects by location
 
-##### As a logged-in user, I want to be able to set my notes to either private or public
+##### As a user, I want to be able to find projects by location
 
 ### Questions
 
--   Where will a logged in user be able to set the status of their notes?
-    -   Logged in user will see a toggled private and public key at the top of the text editor
--   When a note is public, can other users see it?
-    -   Users can see public notes in the global tab.
--   What if the user wants to make a note private?
-    -   Toggling the note from private to public will remove the not from global feed.
--   What if the user wants to copy a note from the feed to edit?
-    -   There will be a make a copy button, and user will see the new note in their notes feed
+-   What will the user see on the home page?
+    -   User will see a list of projects in createdAt order.
+-   What information will be displayed for each project on the home page?
+    -   Users can see the thumbnail image of the project, the location, name, description, and current money raised for the project
+-   Can the user filter projects?
+    -   User can filter projects by location.
+-   Can users search for projects
+    -   There will be a search feature that will display each project related to the search input, that has direct links to the `/projectId`
 
 ### Acceptance Criteria
 
-1. Given that I'm a logged in user
-    - Then I will be able to see and click on `global` tab in the nav bar near my profile information
-2. When I clicked on `Global`
-    - Then I will my feed of global notes by other users, including my own
-3. When I make a new note and toggle it to public
-    - The note will saved in both my notes and the global notes.
-4. When I delete a public note
-    - The note will be no longer be in the feed
-5. When I make a copy of someone's note
-    - The copy will be in my feed
+1. Given that I'm a user
+    - Then I will be able to see all projects in the home page ordered by createdAt
+2. When I filter by location
+    - The feed on the home page displays the projects specific to the location selected below the navbar
+3. When I select a project
+    - User will redirected `/projectId` route
