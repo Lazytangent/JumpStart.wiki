@@ -22,4 +22,5 @@
 
 * Bonus: Google API search feature 
 * Bonus: Countdown for projects 
+* Bonus: Super goal rewards. Brunch, coffee, gifts, etc. 
 * Bonus: Trending page for projects with large pledge amounts
