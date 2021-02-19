@@ -1,6 +1,6 @@
 # Login
 
-##### As an authorized user I want to able to create notebooks and questions. 
+##### As an authorized user I want to able to create notebooks and questions.
 
 ### Questions
 
@@ -106,7 +106,7 @@
 -   Where will a logged in user be able to create a new note?
     -   Logged in user will see a button `new note` near profile information
 -   When creating a new note, where can the user edit a new note?
-    -   User see new text editor on the right of the screen 
+    -   User see new text editor on the right of the screen
 -   Are there required fields for a question?
     -   There are no required fields
 -   What if the user want to delete a note?
@@ -121,7 +121,7 @@
 3. When I edit a new note
     - The new note will be autosaved in the notes feed, and the updated at information will be updated
 4. When I delete a note
-    - The note will be deleted 
+    - The note will be deleted
 
 # Bookmark a note
 
@@ -132,7 +132,7 @@
 -   Where will a logged in user be able to see their favorite notes?
     -   Logged in user will see a button `Bookmarks` near profile information
 -   When selecting a favorite note, will the user be able to edit the information?
-    -   User can only edit the notes they create. 
+    -   User can only edit the notes they create.
 -   What if the user want to delete a favorite note?
     -   Users can undo the bookmark.
 
@@ -156,7 +156,7 @@
 -   Where will a logged in user be able to set the status of their notes?
     -   Logged in user will see a toggled private and public key at the top of the text editor
 -   When a note is public, can other users see it?
-    -   Users can see public notes in the global tab. 
+    -   Users can see public notes in the global tab.
 -   What if the user wants to make a note private?
     -   Toggling the note from private to public will remove the not from global feed.
 -   What if the user wants to copy a note from the feed to edit?
@@ -169,7 +169,7 @@
 2. When I clicked on `Global`
     - Then I will my feed of global notes by other users, including my own
 3. When I make a new note and toggle it to public
-    - The note will saved in both my notes and the global notes. 
+    - The note will saved in both my notes and the global notes.
 4. When I delete a public note
     - The note will be no longer be in the feed
 5. When I make a copy of someone's note
