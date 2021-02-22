@@ -1,7 +1,9 @@
 ***Hosted on Heroku***
+
 * Project is hosted on a live link
 
 ***Basic Requirement***
+
 * Users can sign up, sign in, log out
 * Users cannot use app without logging in
 
@@ -14,7 +16,6 @@
 * Users can find projects by location in certain cities or states or names
 * Users can add images to their projects
 * Users can comment on projects if they make a donate
-
 
 ***
 

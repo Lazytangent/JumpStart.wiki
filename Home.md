@@ -1,1 +1,1 @@
-Welcome to the JumpStart wiki! This is a Kickstarter clone with some GoFundMe influences used as a project for learning at App Academy. Similar to how kickstarter allows people to find products they want to support, JumpStart helps users find others in need and support those people.
+Welcome to the JumpStart wiki! This is a Kickstarter clone with some GoFundMe influences used as a project for learning at App Academy. Similar to how Kickstarter allows people to find products they want to support, JumpStart helps users find others in need and support those people.

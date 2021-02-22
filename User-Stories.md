@@ -39,7 +39,7 @@
 
 # Signup
 
-##### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access JumpStarter
+##### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access JumpStart
 
 ### Questions
 
@@ -125,7 +125,7 @@
 2. When I clicked on `Start a Project`
     - I will be redirected to `/new-project` page with a form field of name and description, and project thumbnail. The name and description field will be required.
 3. When I create a new project
-    - Project associated with userId is created and user will be redirected to the `/:projectId` page.
+    - Project will be associated with my user id is created and user will be redirected to the `/:projectId` page.
 4. When I delete a project
     - Project will be deleted and user will be redirected to the `/` page
 5. When I add images to the project
@@ -141,7 +141,7 @@
     -   Any user can navigate to specific project, and logged in users can donate or make a donation to the project
 -   When making a donation, what will the user see?
     -   Users can add an amount they want to give along with an optional comment.
--   When a user makes a plegde, where will they be redirected?
+-   When a user makes a pledge, where will they be redirected?
     -   Users will be redirected the `/projectId` and they will see their comments on the comment feed in the project portion.
 
 ### Acceptance Criteria
@@ -164,7 +164,7 @@
 ### Questions
 
 -   What will the user see on the home page?
-    -   User will see a list of projects in createdAt order.
+    -   User will see a list of projects in `createdAt` order.
 -   What information will be displayed for each project on the home page?
     -   Users can see the thumbnail image of the project, the location, name, description, and current money raised for the project
 -   Can the user filter projects?
@@ -175,7 +175,7 @@
 ### Acceptance Criteria
 
 1. Given that I'm a user
-    - Then I will be able to see all projects in the home page ordered by createdAt
+    - Then I will be able to see all projects in the home page ordered by `createdAt`
 2. When I filter by location
     - The feed on the home page displays the projects specific to the location selected below the navbar
 3. When I select a project
