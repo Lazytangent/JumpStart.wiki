@@ -3,3 +3,13 @@ Welcome to the JumpStart wiki! This is a Kickstarter clone with some GoFundMe in
 <p align="center">
 <img src="https://raw.githubusercontent.com/Lazytangent/JumpStart/main/react-app/public/logo.png" />
 </p>
+
+## [[User Stories]]
+
+## [[Database Schema]]
+
+## [[Feature List]]
+
+## [[API Documentation]]
+
+## [[Frontend Routes]]
