@@ -12,6 +12,9 @@ Column Name | Data Type | Details
 `city` | varchar | not null
 `state` | varchar | not null
 
+* One-to-Many association with `Projects`
+* Many-to-Many association with `Projects` through `Donations`
+
 ## `Projects`
 
 Column Name | Data Type | Details
@@ -24,6 +27,11 @@ Column Name | Data Type | Details
 `goalAmount` | integer | not null
 `minPledge` | integer | not null
 
+* `userId` references `Users` table
+* One-to-Many association with `Users`
+* Many-to-Many association with `Users` through `Donations`
+* One-to-Many association with `Images`
+
 ## `Donations`
 
 Column Name | Data Type | Details
@@ -35,6 +43,11 @@ Column Name | Data Type | Details
 `comment` | varchar | nullable
 `anonymous` | boolean | not nullable
 
+* `userId` references `Users` table
+* `projectId` references `Projects` table
+* One-to-Many association with `Users`
+* One-to-Many association with `Projects`
+
 ## `Images`
 
 Column Name | Data Type | Details
@@ -43,3 +56,5 @@ Column Name | Data Type | Details
 `projectId` | integer | not null, foreign key
 `imageUrl` | varchar | not null
 
+* `projectId` references `Projects` table
+* One-to-Many association with `Projects`
