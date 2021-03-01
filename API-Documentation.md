@@ -60,11 +60,7 @@ Returns the full list of projects that match the User's location
 
 ### `POST /api/projects`
 
-Returns the new project object
-
-### `GET /api/projects/:projectId`
-
-Returns the project object matching the specified id with its related comments
+Returns the new project object if the form is valid, otherwise it returns the array of errors
 
 ### `PUT /api/projects/:projectId`
 
@@ -72,18 +68,20 @@ Returns the updated project object matching the specified id
 
 ### `DELETE /api/projects/:projectId`
 
-Returns a message of `'success'` upon successful deletion of the drink object and its related comments
+Returns a message of `'Delete successful'` upon successful deletion of the project object and its related donations
 
-## Project Comment Routes
+## Project Donation Routes
 
-### `POST /api/projects/:projectId/comments`
+### `POST /api/donations`
 
-Returns the new comment object if it passes validation
+Returns the new donation object if it passes validation, otherwise it returns the array of errors
 
-### `PUT /api/projects/:projectId/comments/:commentId`
+### `PUT /api/donations/<int:donation_id>`
 
-Returns the updated comment object if it passes validation
+Returns the updated donation object matching the specified id
 
-### `DELETE /api/projects/:projectId/comments/:commentId`
+## Image Routes
 
-Returns a message of `'success'` if the comment was deleted successfully
+### `DELETE /api/images/<int:image_id>`
+
+Returns the updated project object after a successful deletion of the image with the specified id
