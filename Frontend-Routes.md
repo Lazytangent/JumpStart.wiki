@@ -2,7 +2,11 @@ This page documents the User-facing routes: all the routes that the users of the
 
 ## `/`
 
-Home page/Discovery page
+Home page
+
+## `/discover`
+
+Discover page
 
 ## `/new-project`
 
